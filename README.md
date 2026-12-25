@@ -72,3 +72,7 @@ pip install python-docx pypdf
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
